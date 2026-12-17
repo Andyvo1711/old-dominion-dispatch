@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-pairs-prepaid-revenue-with-customer-loyalty-for-nail
 excerpt: "Digital gift cards let nail salons receive money before the service, give clients a reason to return and open the door to new business."
 category: "finance-economy"
 date: "2026-11-23"
-coverImage: "/images/go-nails-e-gift-card-b2b.jpg"
+coverImage: "/images/go-nails-e-gift-card-b2b-16x9.jpg"
 featured: false
 imageCredit: ""
 ---
