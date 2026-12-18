@@ -5,7 +5,7 @@ excerpt: "The money from the Strategic Investment Fund will match philanthropic 
 category: "education"
 date: "2026-12-16"
 coverImage: "/images/uva-allocates-30-million-matching-funds-scholarships.jpg"
-featured: false
+featured: true
 imageFit: "cover"
 imageCredit: "Photo: University of Virginia"
 ---
