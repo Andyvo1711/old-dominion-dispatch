@@ -7,7 +7,7 @@ date: "2026-11-24"
 coverImage: "/images/uva-researcher-five-tips-tackle-holiday-to-do-list-stress.jpg"
 featured: false
 imageFit: "cover"
-imageCredit: "Illustration: Meredith Michael Smith, University Communications"
+imageCredit: "Photo: Polina Kovaleva / Pexels"
 ---
 
 With the holidays approaching and the semester winding down, to-do lists are growing. Between shopping, planning gatherings, studying for finals and finishing projects, even the most organized people can run out of time. A University of Virginia researcher says the fix may be simpler than a new app.
