@@ -7,7 +7,7 @@ date: "2026-12-12"
 coverImage: "/images/plain-yogurt-gut-health-and-weight-management.jpg"
 featured: false
 imageFit: "cover"
-imageCredit: "Photo: Wikimedia Commons (yogurt with fruit)"
+imageCredit: "Photo: Pexels"
 ---
 
 Yogurt is a staple of breakfast tables across Virginia, and for good reason. It is versatile, inexpensive and, when chosen carefully, a nutritious way to start the day.
