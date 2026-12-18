@@ -7,7 +7,7 @@ date: "2026-11-17"
 coverImage: "/images/lentils-and-beans-for-blood-sugar-diabetes-friendly-staples.jpg"
 featured: false
 imageFit: "cover"
-imageCredit: "Photo: Wikimedia Commons (red lentils)"
+imageCredit: "Photo: Vie Studio / Pexels"
 ---
 
 For people managing diabetes or prediabetes, what's on the plate can influence blood sugar throughout the day. Lentils, beans and other legumes are often among the foods dietitians suggest.
