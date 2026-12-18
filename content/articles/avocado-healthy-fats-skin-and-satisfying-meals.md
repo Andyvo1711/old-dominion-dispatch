@@ -7,7 +7,7 @@ date: "2026-12-01"
 coverImage: "/images/avocado-healthy-fats-skin-and-satisfying-meals.jpg"
 featured: false
 imageFit: "cover"
-imageCredit: "Photo: Wikimedia Commons (avocado toast)"
+imageCredit: "Photo: Nicola Barts / Pexels"
 ---
 
 Avocado toast became a cultural shorthand for trendy breakfasts, but the fruit behind it has real nutritional merits, particularly for people who want to eat for glowing skin and steady energy.
