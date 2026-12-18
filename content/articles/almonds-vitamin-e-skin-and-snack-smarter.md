@@ -7,7 +7,7 @@ date: "2026-11-20"
 coverImage: "/images/almonds-vitamin-e-skin-and-snack-smarter.jpg"
 featured: false
 imageFit: "cover"
-imageCredit: "Photo: Wikimedia Commons (almonds)"
+imageCredit: "Photo: cottonbro studio / Pexels"
 ---
 
 Beauty advice often points to the produce aisle, and almonds are a frequent star. They are a tasty, portable snack, and the nutrients they contain do play a role in skin health.
