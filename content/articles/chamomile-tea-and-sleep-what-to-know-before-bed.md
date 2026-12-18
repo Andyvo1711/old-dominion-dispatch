@@ -7,7 +7,7 @@ date: "2026-11-03"
 coverImage: "/images/chamomile-tea-and-sleep-what-to-know-before-bed.jpg"
 featured: false
 imageFit: "cover"
-imageCredit: "Photo: Wikimedia Commons (glass of chamomile tea)"
+imageCredit: "Photo: Tatiane Herder / Pexels"
 ---
 
 As the days grow shorter and colder, many Virginians reach for a warm drink in the evening. Chamomile tea is one of the most popular choices, and it has a long reputation as a gentle sleep aid. Here is what is known and what is not.
