@@ -7,7 +7,7 @@ date: "2026-11-08"
 coverImage: "/images/kiwi-before-bed-fruit-sleep-and-digestion.jpg"
 featured: false
 imageFit: "cover"
-imageCredit: "Photo: Luc Viatour, Wikimedia Commons"
+imageCredit: "Photo: Any Lane / Pexels"
 ---
 
 Late-night snacking has a bad reputation, but a few foods may be friendlier to sleep than others. Kiwifruit is one that has drawn attention from researchers in recent years.
