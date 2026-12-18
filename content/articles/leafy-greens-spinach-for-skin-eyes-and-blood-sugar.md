@@ -7,7 +7,7 @@ date: "2026-12-06"
 coverImage: "/images/leafy-greens-spinach-for-skin-eyes-and-blood-sugar.jpg"
 featured: false
 imageFit: "cover"
-imageCredit: "Photo: Wikimedia Commons (fresh spinach)"
+imageCredit: "Photo: Pixabay / Pexels"
 ---
 
 Dietitians often give the same advice about vegetables: eat more of them, and make many of them green. Spinach and other leafy greens are good reasons why.
