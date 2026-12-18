@@ -1,14 +1,14 @@
 import { CategoryMeta, CategorySlug } from "@/types/article";
 
 // Homepage display order (per project spec — differs from a generic alphabetical order):
-// Education first, then Healthcare, Business Leaders, Finance & Economy,
-// with Beauty & Wellness last.
+// Education first, then Beauty & Wellness, Business Leaders, Finance & Economy,
+// with Healthcare last.
 export const HOMEPAGE_CATEGORY_ORDER: CategorySlug[] = [
   "education",
-  "healthcare",
+  "beauty-wellness",
   "business-leaders",
   "finance-economy",
-  "beauty-wellness",
+  "healthcare",
 ];
 
 export const CATEGORIES: Record<CategorySlug, CategoryMeta> = {
