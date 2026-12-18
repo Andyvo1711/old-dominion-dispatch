@@ -6,6 +6,7 @@ category: "healthcare"
 date: "2026-12-09"
 coverImage: "/images/uva-health-university-medical-center-leapfrog-top-teaching-hospital.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: UVA Health"
 ---
 

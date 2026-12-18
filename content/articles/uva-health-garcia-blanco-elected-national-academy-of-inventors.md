@@ -6,6 +6,7 @@ category: "healthcare"
 date: "2026-12-14"
 coverImage: "/images/uva-health-garcia-blanco-elected-national-academy-of-inventors.jpg"
 featured: false
+imageFit: "contain"
 imageCredit: "Photo: UVA Health"
 ---
 

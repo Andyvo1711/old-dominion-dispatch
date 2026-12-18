@@ -6,6 +6,7 @@ category: "finance-economy"
 date: "2026-12-16"
 coverImage: "/images/spanberger-150-million-extend-virginia-premium-savings-program.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Image: Wikimedia Commons (health insurance illustration)"
 ---
 

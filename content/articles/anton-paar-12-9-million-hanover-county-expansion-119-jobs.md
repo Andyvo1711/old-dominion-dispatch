@@ -6,6 +6,7 @@ category: "business-leaders"
 date: "2026-12-11"
 coverImage: "/images/anton-paar-12-9-million-hanover-county-expansion-119-jobs.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: Wikimedia Commons (Anton Paar headquarters in Graz, Austria)"
 ---
 

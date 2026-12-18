@@ -6,6 +6,7 @@ category: "healthcare"
 date: "2026-12-03"
 coverImage: "/images/uva-health-opens-summer-2027-student-nurse-extern-applications.jpg"
 featured: false
+imageFit: "contain"
 imageCredit: "Photo: UVA Health Nursing"
 ---
 

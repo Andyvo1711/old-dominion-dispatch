@@ -6,6 +6,7 @@ category: "business-leaders"
 date: "2026-12-07"
 coverImage: "/images/spanberger-executive-order-small-business-business-one-stop-fee.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: Wikimedia Commons (Virginia State Capitol, Richmond)"
 ---
 

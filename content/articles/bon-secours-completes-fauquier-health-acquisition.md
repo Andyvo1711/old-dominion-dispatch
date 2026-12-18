@@ -6,6 +6,7 @@ category: "healthcare"
 date: "2026-11-02"
 coverImage: "/images/bon-secours-completes-fauquier-health-acquisition.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: Fauquier Health"
 ---
 

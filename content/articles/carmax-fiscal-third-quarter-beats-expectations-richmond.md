@@ -6,6 +6,7 @@ category: "business-leaders"
 date: "2026-12-17"
 coverImage: "/images/carmax-fiscal-third-quarter-beats-expectations-richmond.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: Wikimedia Commons (CarMax store)"
 ---
 

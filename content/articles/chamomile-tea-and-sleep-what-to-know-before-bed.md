@@ -6,6 +6,7 @@ category: "beauty-wellness"
 date: "2026-11-03"
 coverImage: "/images/chamomile-tea-and-sleep-what-to-know-before-bed.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: Wikimedia Commons (glass of chamomile tea)"
 ---
 

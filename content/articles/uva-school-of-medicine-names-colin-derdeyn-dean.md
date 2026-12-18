@@ -6,6 +6,7 @@ category: "education"
 date: "2026-12-02"
 coverImage: "/images/uva-school-of-medicine-names-colin-derdeyn-dean.jpg"
 featured: false
+imageFit: "contain"
 imageCredit: "Photo: Lathan Goumas, University Communications / UVA Health"
 ---
 

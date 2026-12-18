@@ -6,6 +6,7 @@ category: "business-leaders"
 date: "2026-12-07"
 coverImage: "/images/range-finance-tysons-306-jobs-spanberger.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Image: Google Maps, via FFXnow"
 ---
 

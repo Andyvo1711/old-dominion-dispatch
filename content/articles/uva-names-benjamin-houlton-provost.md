@@ -6,6 +6,7 @@ category: "education"
 date: "2026-12-03"
 coverImage: "/images/uva-names-benjamin-houlton-provost.jpg"
 featured: false
+imageFit: "contain"
 imageCredit: "Photo: Contributed, University of Virginia"
 ---
 

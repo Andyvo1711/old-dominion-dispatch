@@ -6,6 +6,7 @@ category: "finance-economy"
 date: "2026-12-17"
 coverImage: "/images/fairfax-considers-main-street-programs-to-boost-commercial-areas.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: Tysons Community Alliance, via FFXnow"
 ---
 

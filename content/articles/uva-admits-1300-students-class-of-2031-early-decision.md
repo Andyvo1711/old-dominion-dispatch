@@ -6,6 +6,7 @@ category: "education"
 date: "2026-12-11"
 coverImage: "/images/uva-admits-1300-students-class-of-2031-early-decision.jpg"
 featured: false
+imageFit: "contain"
 imageCredit: "Photo: Contributed, University of Virginia"
 ---
 

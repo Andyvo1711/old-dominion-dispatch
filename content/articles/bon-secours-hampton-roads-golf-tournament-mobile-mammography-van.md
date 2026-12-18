@@ -6,6 +6,7 @@ category: "healthcare"
 date: "2026-11-10"
 coverImage: "/images/bon-secours-hampton-roads-golf-tournament-mobile-mammography-van.jpg"
 featured: false
+imageFit: "contain"
 imageCredit: "Photo: Bon Secours Hampton Roads Foundation"
 ---
 

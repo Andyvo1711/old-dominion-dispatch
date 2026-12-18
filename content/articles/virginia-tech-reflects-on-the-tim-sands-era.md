@@ -6,6 +6,7 @@ category: "education"
 date: "2026-12-14"
 coverImage: "/images/virginia-tech-reflects-on-the-tim-sands-era.jpg"
 featured: false
+imageFit: "contain"
 imageCredit: "Photo: Virginia Tech"
 ---
 

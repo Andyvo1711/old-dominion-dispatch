@@ -6,6 +6,7 @@ category: "education"
 date: "2026-12-16"
 coverImage: "/images/uva-allocates-30-million-matching-funds-scholarships.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: University of Virginia"
 ---
 

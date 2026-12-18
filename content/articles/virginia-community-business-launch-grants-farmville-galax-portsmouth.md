@@ -6,6 +6,7 @@ category: "business-leaders"
 date: "2026-12-14"
 coverImage: "/images/virginia-community-business-launch-grants-farmville-galax-portsmouth.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: Wikimedia Commons (downtown Farmville)"
 ---
 

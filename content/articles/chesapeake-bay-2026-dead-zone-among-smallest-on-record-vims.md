@@ -6,6 +6,7 @@ category: "education"
 date: "2026-11-30"
 coverImage: "/images/chesapeake-bay-2026-dead-zone-among-smallest-on-record-vims.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: William & Mary / VIMS"
 ---
 

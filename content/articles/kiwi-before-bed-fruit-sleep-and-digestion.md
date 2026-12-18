@@ -6,6 +6,7 @@ category: "beauty-wellness"
 date: "2026-11-08"
 coverImage: "/images/kiwi-before-bed-fruit-sleep-and-digestion.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: Luc Viatour, Wikimedia Commons"
 ---
 

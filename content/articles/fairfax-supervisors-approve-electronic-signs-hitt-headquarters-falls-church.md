@@ -6,6 +6,7 @@ category: "business-leaders"
 date: "2026-12-15"
 coverImage: "/images/fairfax-supervisors-approve-electronic-signs-hitt-headquarters-falls-church.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: WTOP"
 ---
 

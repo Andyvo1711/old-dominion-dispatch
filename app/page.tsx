@@ -41,6 +41,7 @@ export default function HomePage() {
             <div className="relative w-full aspect-[16/10] rounded-xl overflow-hidden border border-brass-500/30 shadow-2xl">
               <CoverImage
  src={hero.coverImage}
+ fit={hero.imageFit}
  alt={hero.title}
  sizes="(min-width: 1024px) 50vw, 100vw" priority
  className="transition-transform duration-700 group-hover:scale-105"

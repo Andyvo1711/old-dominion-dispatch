@@ -5,6 +5,7 @@ interface CoverImageProps {
   alt: string;
   sizes: string;
   priority?: boolean;
+  fit?: "cover" | "contain";
   className?: string;
 }
 
@@ -18,8 +19,21 @@ export default function CoverImage({
   alt,
   sizes,
   priority = false,
+  fit = "contain",
   className = "",
 }: CoverImageProps) {
+  if (fit === "cover") {
+    return (
+      <Image
+        src={src}
+        alt={alt}
+        fill
+        sizes={sizes}
+        priority={priority}
+        className={`object-cover ${className}`}
+      />
+    );
+  }
   return (
     <>
       <Image

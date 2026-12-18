@@ -6,6 +6,7 @@ category: "finance-economy"
 date: "2026-12-17"
 coverImage: "/images/pjm-may-cut-power-to-data-centers-to-avoid-rolling-outages-next-summer.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: AP/Ted Shaffrey, File (data centers in Ashburn)"
 ---
 

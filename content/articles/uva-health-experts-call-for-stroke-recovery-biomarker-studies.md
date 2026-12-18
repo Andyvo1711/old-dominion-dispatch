@@ -6,6 +6,7 @@ category: "healthcare"
 date: "2026-12-14"
 coverImage: "/images/uva-health-experts-call-for-stroke-recovery-biomarker-studies.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Image: UVA Health"
 ---
 

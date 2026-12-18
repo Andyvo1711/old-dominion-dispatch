@@ -6,6 +6,7 @@ category: "healthcare"
 date: "2026-12-02"
 coverImage: "/images/uva-health-surgical-care-riverside-newsweek-top-ambulatory-surgery-center.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: UVA Health"
 ---
 

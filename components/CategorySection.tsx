@@ -38,6 +38,7 @@ export default function CategorySection({
           <div className="relative w-full aspect-[16/9] overflow-hidden bg-navy-100">
             <CoverImage
  src={featured.coverImage}
+ fit={featured.imageFit}
  alt={featured.title}
  sizes="(min-width: 1024px) 60vw, 100vw"
  className="transition-transform duration-500 group-hover:scale-105"

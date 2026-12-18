@@ -6,6 +6,7 @@ category: "education"
 date: "2026-12-08"
 coverImage: "/images/jmu-winter-commencement-governor-spanberger-speaker.jpg"
 featured: false
+imageFit: "contain"
 imageCredit: "Photo: James Madison University"
 ---
 

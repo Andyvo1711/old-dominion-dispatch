@@ -6,6 +6,7 @@ category: "education"
 date: "2026-12-09"
 coverImage: "/images/william-mary-names-alexandria-russell-lemon-project-director.jpg"
 featured: false
+imageFit: "contain"
 imageCredit: "Photo: William & Mary"
 ---
 

@@ -6,6 +6,7 @@ category: "beauty-wellness"
 date: "2026-11-24"
 coverImage: "/images/uva-researcher-five-tips-tackle-holiday-to-do-list-stress.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Illustration: Meredith Michael Smith, University Communications"
 ---
 

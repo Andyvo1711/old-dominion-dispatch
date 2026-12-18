@@ -6,6 +6,7 @@ category: "beauty-wellness"
 date: "2026-11-20"
 coverImage: "/images/almonds-vitamin-e-skin-and-snack-smarter.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: Wikimedia Commons (almonds)"
 ---
 

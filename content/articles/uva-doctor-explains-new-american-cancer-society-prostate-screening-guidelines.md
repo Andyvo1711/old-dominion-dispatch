@@ -6,6 +6,7 @@ category: "healthcare"
 date: "2026-12-07"
 coverImage: "/images/uva-doctor-explains-new-american-cancer-society-prostate-screening-guidelines.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Illustration: Meredith Michael Smith, University Communications"
 ---
 

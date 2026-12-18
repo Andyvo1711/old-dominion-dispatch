@@ -6,6 +6,7 @@ category: "business-leaders"
 date: "2026-12-04"
 coverImage: "/images/virginia-economic-summit-spanberger-keynote-business-climate.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: Wikimedia Commons (Virginia State Capitol, Richmond)"
 ---
 

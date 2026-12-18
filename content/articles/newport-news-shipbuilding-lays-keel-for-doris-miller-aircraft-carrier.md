@@ -6,6 +6,7 @@ category: "business-leaders"
 date: "2026-12-06"
 coverImage: "/images/newport-news-shipbuilding-lays-keel-for-doris-miller-aircraft-carrier.jpg"
 featured: false
+imageFit: "contain"
 imageCredit: "Photo: Peter Casey / The Virginian-Pilot"
 ---
 

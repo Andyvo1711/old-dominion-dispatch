@@ -6,6 +6,7 @@ category: "finance-economy"
 date: "2026-12-14"
 coverImage: "/images/spanberger-free-k-12-school-meals-budget-proposal.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: WTOP"
 ---
 

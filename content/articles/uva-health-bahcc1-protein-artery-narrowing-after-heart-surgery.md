@@ -6,6 +6,7 @@ category: "healthcare"
 date: "2026-12-10"
 coverImage: "/images/uva-health-bahcc1-protein-artery-narrowing-after-heart-surgery.jpg"
 featured: false
+imageFit: "contain"
 imageCredit: "Photo: UVA Health"
 ---
 

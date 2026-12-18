@@ -6,6 +6,7 @@ category: "beauty-wellness"
 date: "2026-12-01"
 coverImage: "/images/avocado-healthy-fats-skin-and-satisfying-meals.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: Wikimedia Commons (avocado toast)"
 ---
 

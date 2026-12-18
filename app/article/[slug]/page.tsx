@@ -67,6 +67,7 @@ export default async function ArticlePage({
       <div className="relative w-full aspect-[16/9] rounded-xl overflow-hidden mt-8 border border-navy-700/10 bg-navy-100">
         <CoverImage
  src={article.coverImage}
+ fit={article.imageFit}
  alt={article.title}
  sizes="(min-width: 768px) 768px, 100vw" priority
  className=""

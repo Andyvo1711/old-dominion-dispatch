@@ -6,6 +6,7 @@ category: "education"
 date: "2026-12-12"
 coverImage: "/images/vcu-celebrates-december-graduation-more-than-2600-students.jpg"
 featured: false
+imageFit: "contain"
 imageCredit: "Photo: WWBT NBC12"
 ---
 

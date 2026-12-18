@@ -6,6 +6,7 @@ category: "finance-economy"
 date: "2026-12-17"
 coverImage: "/images/fairfax-office-market-stabilizing-older-buildings-challenged.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: FFXnow"
 ---
 

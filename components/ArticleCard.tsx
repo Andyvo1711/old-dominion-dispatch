@@ -13,6 +13,7 @@ export default function ArticleCard({ article }: { article: ArticleSummary }) {
       <div className="relative w-full aspect-[16/9] overflow-hidden bg-navy-100">
         <CoverImage
  src={article.coverImage}
+ fit={article.imageFit}
  alt={article.title}
  sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
  className="transition-transform duration-500 group-hover:scale-105"

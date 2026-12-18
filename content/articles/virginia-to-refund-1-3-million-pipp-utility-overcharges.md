@@ -6,6 +6,7 @@ category: "finance-economy"
 date: "2026-12-15"
 coverImage: "/images/virginia-to-refund-1-3-million-pipp-utility-overcharges.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: Associated Press, via WTOP"
 ---
 

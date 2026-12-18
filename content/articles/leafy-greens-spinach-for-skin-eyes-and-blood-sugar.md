@@ -6,6 +6,7 @@ category: "beauty-wellness"
 date: "2026-12-06"
 coverImage: "/images/leafy-greens-spinach-for-skin-eyes-and-blood-sugar.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: Wikimedia Commons (fresh spinach)"
 ---
 

@@ -19,6 +19,8 @@ export interface ArticleFrontmatter {
   coverImage: string;
   featured: boolean;
   imageCredit: string;
+  /** "contain" = whole photo over blurred backdrop (portraits); "cover" = fill frame. Default: contain. */
+  imageFit?: "cover" | "contain";
 }
 
 export interface Article extends ArticleFrontmatter {

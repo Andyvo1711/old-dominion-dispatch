@@ -6,6 +6,7 @@ category: "business-leaders"
 date: "2026-12-17"
 coverImage: "/images/tinys-corner-play-cafe-opens-tysons-corner-center.jpg"
 featured: false
+imageFit: "contain"
 imageCredit: "Photo: Mary Stachyra Lopez / FFXnow"
 ---
 

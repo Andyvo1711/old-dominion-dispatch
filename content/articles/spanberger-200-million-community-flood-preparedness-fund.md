@@ -6,6 +6,7 @@ category: "finance-economy"
 date: "2026-12-01"
 coverImage: "/images/spanberger-200-million-community-flood-preparedness-fund.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: U.S. Navy, Naval Station Norfolk during Hurricane Isabel (Wikimedia Commons)"
 ---
 

@@ -6,6 +6,7 @@ category: "healthcare"
 date: "2026-12-08"
 coverImage: "/images/uva-health-archaea-colon-barrier-inflammatory-bowel-disease.jpg"
 featured: false
+imageFit: "contain"
 imageCredit: "Photo: UVA Health"
 ---
 

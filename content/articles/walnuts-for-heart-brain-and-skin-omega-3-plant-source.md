@@ -6,6 +6,7 @@ category: "beauty-wellness"
 date: "2026-11-27"
 coverImage: "/images/walnuts-for-heart-brain-and-skin-omega-3-plant-source.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: Wikimedia Commons (walnuts)"
 ---
 

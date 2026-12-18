@@ -6,6 +6,7 @@ category: "finance-economy"
 date: "2026-12-09"
 coverImage: "/images/spanberger-medical-debt-relief-healthcare-cost-proposals-suffolk.jpg"
 featured: false
+imageFit: "contain"
 imageCredit: "Photo: WSET"
 ---
 

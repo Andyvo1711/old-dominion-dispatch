@@ -6,6 +6,7 @@ category: "education"
 date: "2026-12-11"
 coverImage: "/images/george-mason-and-microsoft-partner-ai-ready-workforce.jpg"
 featured: false
+imageFit: "contain"
 imageCredit: "Photo: Ron Aira / Office of University Branding, George Mason University"
 ---
 

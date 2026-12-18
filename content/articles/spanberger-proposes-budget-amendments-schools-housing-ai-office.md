@@ -6,6 +6,7 @@ category: "finance-economy"
 date: "2026-12-17"
 coverImage: "/images/spanberger-proposes-budget-amendments-schools-housing-ai-office.jpg"
 featured: false
+imageFit: "contain"
 imageCredit: "Photo: WTOP"
 ---
 

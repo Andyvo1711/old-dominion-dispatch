@@ -6,6 +6,7 @@ category: "beauty-wellness"
 date: "2026-11-17"
 coverImage: "/images/lentils-and-beans-for-blood-sugar-diabetes-friendly-staples.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: Wikimedia Commons (red lentils)"
 ---
 

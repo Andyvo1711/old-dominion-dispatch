@@ -6,6 +6,7 @@ category: "beauty-wellness"
 date: "2026-12-12"
 coverImage: "/images/plain-yogurt-gut-health-and-weight-management.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: Wikimedia Commons (yogurt with fruit)"
 ---
 

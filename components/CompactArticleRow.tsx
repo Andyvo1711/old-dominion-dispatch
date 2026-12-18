@@ -15,6 +15,7 @@ export default function CompactArticleRow({
       <div className="relative shrink-0 w-20 h-16 sm:w-24 sm:h-[4.5rem] rounded-md overflow-hidden bg-navy-100">
         <CoverImage
  src={article.coverImage}
+ fit={article.imageFit}
  alt={article.title}
  sizes="120px"
  className="transition-transform duration-500 group-hover:scale-105"

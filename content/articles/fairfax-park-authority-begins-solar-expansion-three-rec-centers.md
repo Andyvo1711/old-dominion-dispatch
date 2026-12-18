@@ -6,6 +6,7 @@ category: "finance-economy"
 date: "2026-12-17"
 coverImage: "/images/fairfax-park-authority-begins-solar-expansion-three-rec-centers.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: FFXnow (South Run RECenter)"
 ---
 

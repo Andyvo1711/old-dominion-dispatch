@@ -6,6 +6,7 @@ category: "beauty-wellness"
 date: "2026-11-13"
 coverImage: "/images/cherries-and-sleep-natural-melatonin-source.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: Wikimedia Commons (basket of sweet cherries)"
 ---
 

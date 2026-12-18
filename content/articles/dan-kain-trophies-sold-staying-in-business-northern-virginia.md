@@ -6,6 +6,7 @@ category: "business-leaders"
 date: "2026-12-17"
 coverImage: "/images/dan-kain-trophies-sold-staying-in-business-northern-virginia.jpg"
 featured: false
+imageFit: "cover"
 imageCredit: "Photo: Courtesy of Dan Kain Trophies, via ARLnow"
 ---
 
