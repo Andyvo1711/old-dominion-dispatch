@@ -3,7 +3,7 @@ title: "Go Nails E-Gift Card Turns Thoughtful Intentions Into Self-Care Time"
 slug: "go-nails-e-gift-card-turns-thoughtful-intentions-into-self-care-time"
 excerpt: "Turn good intentions into a real break for beauty and self-care, even when finding the perfect present feels hard."
 category: "finance-economy"
-date: "2026-12-17"
+date: "2026-06-12"
 coverImage: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 imageCredit: ""
