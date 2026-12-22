@@ -17,6 +17,8 @@ Those who seem to have everything are best served by something personal and a li
 
 The Go Nails E-Gift Card brings that together in a digital nail salon gift card.
 
+Holiday gifting does not have to begin in December. An idea saved today can be ready when the season comes.
+
 ## A Gift of Feeling Good
 
 Fresh nails and a quiet half hour can lift a mood and add comfort to the week.
